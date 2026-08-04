@@ -18,6 +18,10 @@
 
 <br/><br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2000&pause=800&color=00FF9C&center=true&vCenter=true&width=320&height=32&lines=%F0%9F%9F%A2+Ready+for+New+Opportunities" alt="status chip" />
+
+<br/>
+
 <img src="https://komarev.com/ghpvc/?username=bharathmrr&label=Profile%20Views&color=00f7ff&style=for-the-badge" alt="profile views" />
 
 </div>
@@ -26,24 +30,57 @@
 
 ## 👨‍💻 About Me
 
-```python
-class Bharathsimha(Developer):
-    def __init__(self):
-        self.name = "Bharathsimha Reddy Putta"
-        self.role = "Full Stack AI Developer"
-        self.focus = ["LLM Engineering", "Agentic AI", "MLOps"]
-        self.location = "Madanapalle, India"
-        self.looking_for = ["AI Engineer", "ML Developer", "Full Stack AI Developer"]
+```mermaid
+%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#1C1C2E', 'primaryTextColor': '#fff', 'primaryBorderColor': '#00F7FF', 'lineColor': '#00F7FF', 'fontFamily': 'Fira Code', 'fontSize': '14px' }}}%%
+flowchart LR
+    subgraph Y2021["📘 2021 · The Beginning"]
+        direction TB
+        A1["🎓 Started B.Tech CS"]
+        A2["🐍 Python · Java"]
+        A3["📚 Data Structures & Algorithms"]
+    end
 
-    def about(self):
-        return (
-            "Computer Science graduate specializing in AI & ML, "
-            "building end-to-end solutions across computer vision, "
-            "NLP, and DeFi analytics — from research to production."
-        )
+    subgraph Y2022["💻 2022 · Full Stack"]
+        direction TB
+        B1["🌐 Full Stack Developer"]
+        B2["⚙️ Flask · Django"]
+        B3["⚛️ React · REST APIs"]
+    end
 
-    def current_goal(self):
-        return "Building autonomous, scalable AI systems 🚀"
+    subgraph Y2023["🤖 2023 · Machine Learning"]
+        direction TB
+        C1["📊 Machine Learning"]
+        C2["🔥 TensorFlow · PyTorch"]
+        C3["👁️ OpenCV · Scikit-learn"]
+    end
+
+    subgraph Y2024["🔗 2024 · LLM & Agents"]
+        direction TB
+        D1["🧠 LLM & Agentic AI"]
+        D2["🦜 LangChain · LangGraph"]
+        D3["📖 RAG · Hugging Face"]
+    end
+
+    subgraph Y2025["🚀 2025 · AI Engineer"]
+        direction TB
+        E1["🏗️ AI System Design"]
+        E2["🤝 Multi-Agent Systems · MCP"]
+        E3["✅ Full Stack AI Engineer"]
+    end
+
+    Y2021 ==>|grew into| Y2022 ==>|leveled up| Y2023 ==>|specialized| Y2024 ==>|matured into| Y2025
+
+    classDef y2021 fill:#1C1C2E,stroke:#00F7FF,stroke-width:2px,color:#fff
+    classDef y2022 fill:#1C1C2E,stroke:#00E5FF,stroke-width:2px,color:#fff
+    classDef y2023 fill:#1C1C2E,stroke:#FF6F00,stroke-width:2px,color:#fff
+    classDef y2024 fill:#1C1C2E,stroke:#8E75B2,stroke-width:2px,color:#fff
+    classDef y2025 fill:#00F7FF,stroke:#00F7FF,stroke-width:3px,color:#000
+
+    class Y2021 y2021
+    class Y2022 y2022
+    class Y2023 y2023
+    class Y2024 y2024
+    class Y2025 y2025
 ```
 
 - 🎓 Computer Science graduate specializing in **Artificial Intelligence & Machine Learning**
@@ -51,9 +88,11 @@ class Bharathsimha(Developer):
 - 🧠 Designed and shipped end-to-end AI solutions across **computer vision, NLP, and DeFi analytics**
 - 🔭 Currently building **agentic AI platforms** with LangChain / LangGraph / MCP
 - 🌱 Exploring **Generative AI** — diffusion models, autoencoders, and GANs
-- 📍 Based in Madanapalle, India
+- 📍 Based in Bangalore, India
 
 <br/>
+
+---
 
 ## 🛠️ Tech Stack
 
@@ -99,6 +138,8 @@ class Bharathsimha(Developer):
 
 <br/>
 
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -118,6 +159,8 @@ class Bharathsimha(Developer):
 
 <br/>
 
+---
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
@@ -128,45 +171,19 @@ class Bharathsimha(Developer):
 
 <br/>
 
-## 📌 Pinned Projects
+---
+
+## 🤝 Let's Connect
 
 <div align="center">
 
-<a href="https://github.com/bharathmrr/BuildPilot-Agentic-MVP-Generator-with-MCP">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bharathmrr&repo=BuildPilot-Agentic-MVP-Generator-with-MCP&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/bharathmrr/agentic-graph-rag-as-a-service">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bharathmrr&repo=agentic-graph-rag-as-a-service&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/bharathmrr/AutoDevOps-LLM-Powered-Infrastructure-Orchestration">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bharathmrr&repo=AutoDevOps-LLM-Powered-Infrastructure-Orchestration&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/bharathmrr/Agentic-AI-Workflow-DragAI-Edition-">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bharathmrr&repo=Agentic-AI-Workflow-DragAI-Edition-&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/bharathmrr/Drag.ai-mcp-chatbbot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bharathmrr&repo=Drag.ai-mcp-chatbbot&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/bharathmrr/Mlops-complte-on-Medical-Insurance-Cost-Dataset">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bharathmrr&repo=Mlops-complte-on-Medical-Insurance-Cost-Dataset&theme=tokyonight&hide_border=true" />
+I'm open to **AI Engineer**, **Machine Learning Developer**, and **Full Stack AI Developer** roles — feel free to reach out!
+
+<a href="https://www.linkedin.com/in/bharathsimha-reddy-putta-a2292a211/" target="_blank">
+  <img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-</div>
-
-<br/>
-
-### 🌟 Project Highlights
-
-- 🧩 **[BuildPilot](https://github.com/bharathmrr/BuildPilot-Agentic-MVP-Generator-with-MCP)** — Autonomous platform turning ideas into production-ready MVPs using LangGraph agents and FastMCP, with LLM-driven planning, code generation, and deployment pipelines.
-- 🕸️ **[Agentic Graph RAG](https://github.com/bharathmrr/agentic-graph-rag-as-a-service)** — Production-grade Graph RAG platform that auto-builds knowledge graphs from unstructured data, combining vector, graph, and logical retrieval with autonomous agents.
-- ⚙️ **[AutoDevOps](https://github.com/bharathmrr/AutoDevOps-LLM-Powered-Infrastructure-Orchestration)** — Converts plain-English commands into production-ready Infrastructure-as-Code using a fine-tuned LLM with RAG, cutting manual setup by ~95%.
-- 🖱️ **[DragAI Workflow](https://github.com/bharathmrr/Agentic-AI-Workflow-DragAI-Edition-)** — Drag-and-drop platform for visually orchestrating multi-agent AI systems.
-- 🤖 **[Drag.ai MCP Chatbot](https://github.com/bharathmrr/Drag.ai-mcp-chatbbot)** — ChatGPT-style agentic system integrating LangChain, LangGraph, and FastMCP with 10 MCP tools and persistent memory.
-- 🏥 **[MLOps: Medical Insurance Cost](https://github.com/bharathmrr/Mlops-complte-on-Medical-Insurance-Cost-Dataset)** — Full MLOps pipeline with CI/CD and MLflow on a medical insurance cost dataset.
-
-<br/>
-
-<div align="center">
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8000FF&height=120&section=footer" width="100%"/>
 
