@@ -1,195 +1,27 @@
 <div align="center">
 
-# 👋 Hi, I'm Bharath Simha Reddy
+# Bharathsimha Reddy Putta
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=900&lines=Full+Stack+AI+Developer;LLM+%26+Agentic+AI+Specialist;Machine+Learning+Engineer;FastAPI+%7C+LangChain+%7C+Python;Building+Production+Ready+AI+Applications🚀" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=620&lines=AI+and+ML+Engineer;Generative+AI%2C+LLMs%2C+RAG+and+AI+Agents;Shipped+5+production+AI+platforms;Cut+LLM+inference+cost+by+60%25;IEEE+published" />
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=bharathmrr&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-
-<a href="https://github.com/bharathmrr">
-<img src="https://img.shields.io/github/followers/bharathmrr?label=Followers&style=for-the-badge"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharathsimha-reddy-putta-a2292a211)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=githubpages&logoColor=white)](https://bharathmrr.github.io/BHARATHSIMHA_REDDY_PO/)
+[![IEEE Paper](https://img.shields.io/badge/IEEE%20Paper-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/10987354/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:bharathreddyget@gmail.com)
 
 </div>
 
----
+<div align="center">
 
-# 💫 About Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=700&color=36BCF7&center=true&vCenter=true&width=760&lines=Python+%C2%B7+FastAPI+%C2%B7+Django+%C2%B7+Flask+%C2%B7+Node.js+%C2%B7+React;LLMs+%C2%B7+RAG+%C2%B7+LangGraph+%C2%B7+LangChain+%C2%B7+MCP+%C2%B7+PyTorch+%C2%B7+TensorFlow;PostgreSQL+%C2%B7+MongoDB+%C2%B7+Neo4j+%C2%B7+Redis+%C2%B7+ChromaDB+%C2%B7+pgvector;Docker+%C2%B7+Kubernetes+%C2%B7+Linux+%C2%B7+CI%2FCD+%C2%B7+AWS+%C2%B7+Azure;Prometheus+%C2%B7+Grafana+%C2%B7+OpenTelemetry+%C2%B7+Celery" />
 
-<img align="right" width="420" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<br>
 
-### 👨‍💻 Full Stack AI Developer
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,nodejs,react,pytorch,tensorflow" />
+<br>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,neo4j,docker,kubernetes,aws,azure,linux,git" />
 
-I am a **Computer Science Graduate** specializing in **Artificial Intelligence & Machine Learning**.
-
-I build production-ready AI applications powered by **LLMs, Agentic AI, Computer Vision, NLP, and Full Stack Development**.
-
-### 🚀 Current Focus
-
-- 🤖 Large Language Models
-- 🧠 Agentic AI Systems
-- 🔗 LangChain & LangGraph
-- ⚡ FastAPI Backend
-- 🎨 Generative AI
-- 👁️ Computer Vision
-- 📈 Machine Learning
-- ☁️ Cloud Deployment
-
----
-
-# 💻 AI Developer Card
-
-```python
-
-class Bharath:
-
-    def __init__(self):
-
-        self.name = "Bharath Simha Reddy"
-
-        self.role = "Full Stack AI Developer"
-
-        self.language = [
-            "Python",
-            "Java",
-            "JavaScript"
-        ]
-
-        self.frameworks = [
-            "FastAPI",
-            "Flask",
-            "Django",
-            "Streamlit",
-            "React"
-        ]
-
-        self.ai = [
-            "LangChain",
-            "LangGraph",
-            "Google Gemini",
-            "Hugging Face",
-            "Transformers"
-        ]
-
-        self.ml = [
-            "TensorFlow",
-            "PyTorch",
-            "Scikit-learn",
-            "OpenCV"
-        ]
-
-        self.database = [
-            "MySQL",
-            "MongoDB",
-            "SQLite"
-        ]
-
-        self.devops = [
-            "Docker",
-            "Git",
-            "REST APIs",
-            "DVC"
-        ]
-
-    def current_status():
-
-        return "Transforming ideas into AI Products 🚀"
-
-```
-
----
-
-# ⚙️ Tech Stack
-
-## 👨‍💻 Programming
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,html,css"/>
-
-</p>
-
----
-
-## ⚡ Frameworks
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=react,fastapi,flask,django"/>
-
-</p>
-
----
-
-## 🤖 AI & Machine Learning
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
-
-</p>
-
-<p>
-
-<img src="https://img.shields.io/badge/LangChain-00C853?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/LangGraph-blue?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/HuggingFace-yellow?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/OpenCV-red?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Scikit--Learn-orange?style=for-the-badge"/>
-
-</p>
-
----
-
-## ☁️ Cloud & DevOps
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,mongodb,mysql,sqlite"/>
-
-</p>
-
-
-
-# 🏆 Areas of Expertise
-
-| AI | Backend | Cloud |
-|:------|:------|:------|
-| LLMs | FastAPI | Render |
-| LangChain | Flask | Vercel |
-| LangGraph | Django | HuggingFace |
-| NLP | REST APIs | Docker |
-| Computer Vision | React | GitHub |
-
----
-
-# 🎯 Specializations
-
-✅ Agentic AI
-
-✅ Large Language Models
-
-✅ Machine Learning
-
-✅ Deep Learning
-
-✅ Computer Vision
-
-✅ OCR
-
-✅ NLP
-
-✅ Sketch2Code
-
-✅ EEG Signal Processing
-
-✅ DeFi Credit Scoring
+</div>
 
